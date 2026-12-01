@@ -1,0 +1,24 @@
+{
+  "name": "pravah",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Process mining platform: event log ingestion, process discovery, conformance checking and bottleneck analysis.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "pravah": "src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "bench": "node bench/bench.ts",
+    "pravah": "node src/cli.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "5.9.3"
+  }
+}
